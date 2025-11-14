@@ -1,0 +1,8 @@
+S -> aSb | ab
+
+S -> SS | (S) | ε
+
+S -> 0S0 | 1S1 | 0 | 1 | ε
+
+S -> aSb | aAb
+A -> bA | ε

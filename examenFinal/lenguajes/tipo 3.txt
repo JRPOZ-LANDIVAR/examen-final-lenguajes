@@ -1,0 +1,23 @@
+S -> aS | bS | ε
+
+S -> aA
+A -> bS | ε
+
+
+S -> aS | a
+
+
+S -> aA | bB
+A -> aS | a
+B -> bS | b
+
+
+S -> aS | bA | ε
+A -> bS
+
+
+S -> aA | ε
+A -> bS
+
+
+S -> aS | ε

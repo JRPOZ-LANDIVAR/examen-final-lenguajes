@@ -1,0 +1,4 @@
+S -> AB
+A -> aA | a
+B -> Bb | b
+AB -> ε
